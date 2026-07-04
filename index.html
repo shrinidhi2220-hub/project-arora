@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Project Aurora ❤️</title>
+
+<meta name="description"
+content="A small interactive story hidden inside a heart.">
+
+<link rel="preconnect"
+href="https://fonts.googleapis.com">
+
+<link rel="preconnect"
+href="https://fonts.gstatic.com"
+crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Cinzel:wght@500;700&family=Dancing+Script:wght@700&display=swap"
+rel="stylesheet">
+
+<link rel="stylesheet"
+href="style.css">
+
+</head>
+
+<body>
+
+<!-- ==========================================
+BACKGROUND LAYERS
+========================================== -->
+
+<div id="aurora"></div>
+
+<div id="stars"></div>
+
+<div id="gradientOverlay"></div>
+
+<canvas id="particleCanvas"></canvas>
+
+<canvas id="confettiCanvas"></canvas>
+
+<!-- ==========================================
+LOADING SCREEN
+========================================== -->
+
+<section
+id="loadingScreen"
+class="screen active">
+
+<div class="loader">
+
+<div class="loaderHeart">
+
+❤️
+
+</div>
+
+<h1>
+
+Project Aurora
+
+</h1>
+
+<p>
+
+Preparing something beautiful...
+
+</p>
+
+<div class="loadingBar">
+
+<div class="loadingFill">
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+MAIN APP
+========================================== -->
+
+<main
+id="app"
+class="hidden">
+
+<!-- ======================================
+HOME
+====================================== -->
+
+<section
+id="home"
+class="page active">
+
+<div class="glass hero">
+
+<p class="eyebrow">
+
+FOR SOMEONE SPECIAL
+
+</p>
+
+<h1>
+
+A Letter Hidden
+Inside A Heart
+
+</h1>
+
+<p class="intro">
+
+Some gifts can't be wrapped.
+
+Some feelings can't be spoken.
+
+So I hid mine
+inside this little heart.
+
+</p>
+
+<!-- ==============================
+HEART
+============================== -->
+
+<div id="heartArea">
+
+<div id="heartGlow"></div>
+
+<div id="heart">
+
+<span class="core">
+
+❤️
+
+</span>
+
+<span class="ring ring1"></span>
+
+<span class="ring ring2"></span>
+
+<span class="ring ring3"></span>
+
+</div>
+
+</div>
+
+<p id="instruction">
+
+Move closer...
+
+Let's see
+if you can catch it.
+
+</p>
+
+<div id="storyText">
+
+<!-- JS -->
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ======================================
+LETTER PAGE
+====================================== -->
+
+<section
+id="letterPage"
+class="page hidden">
+
+<div class="glass letterCard">
+
+<div class="letterTop">
+
+<div class="letterHeart">
+
+❤️
+
+</div>
+
+<h2>
+
+Dear Best Friend,
+
+</h2>
+
+<p>
+
+Some words...
+that deserve more than a message.
+
+</p>
+
+</div>
+
+<div id="letterContent">
+
+<!-- Filled by JavaScript -->
+
+</div>
+
+<button
+id="continueButton">
+
+Open Your Surprise
+
+</button>
+
+</div>
+
+</section>
+
+<!-- ======================================
+CERTIFICATE
+====================================== -->
+
+<section
+id="certificatePage"
+class="page hidden">
+
+<div class="certificate">
+
+<div class="certificateGlow"></div>
+
+<div class="certificateBorder">
+
+<p class="certificateLabel">
+
+OFFICIAL FRIENDSHIP CERTIFICATE
+
+</p>
+
+<h1>
+
+🏆
+
+</h1>
+
+<h2>
+
+Permanent Best Friend
+
+</h2>
+
+<p>
+
+This certificate is proudly awarded to
+
+</p>
+
+<h3 id="friendName">
+
+Your Best Friend
+
+</h3>
+
+<p class="certificateReason">
+
+For making ordinary days
+feel unforgettable,
+bringing happiness without asking,
+and proving that
+real friendship is priceless.
+YALLADKU thenkew
+
+</p>
+
+<div class="certificateFooter">
+
+<div>
+
+<span>
+
+Signed
+
+</span>
+
+<h4>
+
+With ❤️
+
+</h4>
+
+</div>
+
+<div>
+
+<span>
+
+Valid Until
+
+</span>
+
+<h4>
+
+Forever
+
+</h4>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ======================================
+ENDING PAGE
+====================================== -->
+
+<section
+id="endingPage"
+class="page hidden">
+
+<div class="glass endingCard">
+
+<div class="endingHeart">
+
+❤️
+
+</div>
+
+<h1>
+
+Thank You
+
+</h1>
+
+<p>
+
+Some people enter our lives
+and quietly become
+our favorite chapter.
+
+Thank you
+for being mine.
+
+</p>
+
+<h2>
+
+See you
+in every lifetime.
+
+</h2>
+
+</div>
+
+</section>
+
+<!-- ======================================
+POPUP MESSAGE
+====================================== -->
+
+<div
+id="popup"
+class="hidden">
+
+<div class="popupCard">
+
+<p id="popupMessage">
+
+Almost...
+
+</p>
+
+</div>
+
+</div>
+
+<!-- ======================================
+OVERLAYS
+====================================== -->
+
+<div id="fadeOverlay"></div>
+
+<div id="flashOverlay"></div>
+
+<div id="cursorGlow"></div>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
