@@ -58,7 +58,7 @@ typing: false
 ========================================================== */
 
 const introText =
-"Catch the little heart... It has been waiting only for you ❤️";
+"Catch the little heart... and tap on it ❤️";
 
 const letterText =
 `HMMM !,
